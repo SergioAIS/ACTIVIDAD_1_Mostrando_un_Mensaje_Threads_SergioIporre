@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">thread1</string>
+    <string name="hilo_ejecutado">Hilo Ejecutado exitosamente</string>
+</resources>
